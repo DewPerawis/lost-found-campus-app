@@ -99,8 +99,8 @@ test/                     Unit and widget tests
 
 ## My role and contribution
 
-**Perawis Buranasing (Dew)** implemented the app end to end: the screens and navigation, authentication, item posts and image upload, chat, profile management, and the Firebase integration.
+**Perawis Buranasing (Dew)** implemented the Flutter application and Firebase integration end to end: all screens and navigation, authentication, item posts and image upload, real-time chat, and profile management.
 
 ## Academic context
 
-ITCS259 Mobile Application Development, Faculty of ICT, Mahidol University. Teammates: Phana Mahachairachun and Pathompong Prasitphol.
+ITCS259 Mobile Application Development, Faculty of ICT, Mahidol University. Teammates Phana Mahachairachun and Pathompong Prasitphol contributed UI/UX design mockups and course deliverables.
